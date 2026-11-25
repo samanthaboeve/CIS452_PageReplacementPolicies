@@ -1,0 +1,1 @@
+/usr/bin/nasm "CMakeFiles/short-loop.dir/short-loop.asm.o" -o short-loop 

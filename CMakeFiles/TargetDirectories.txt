@@ -1,0 +1,4 @@
+/home/boevesa/CIS452prp/CMakeFiles/vmtrace.dir
+/home/boevesa/CIS452prp/CMakeFiles/short-loop.dir
+/home/boevesa/CIS452prp/CMakeFiles/edit_cache.dir
+/home/boevesa/CIS452prp/CMakeFiles/rebuild_cache.dir
